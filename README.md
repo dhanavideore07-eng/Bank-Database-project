@@ -7,6 +7,6 @@ To create a bank database system to manage customer, account and transaction det
 - Customer details
 - Account details
 - Transaction details
-## Technolodies used
-- PostgresSQL
-- Github
+## Technologies used
+- PostgreSQL
+- GitHub
