@@ -10,3 +10,7 @@ To create a bank database system to manage customer, account and transaction det
 ## Technologies used
 - PostgreSQL
 - GitHub
+
+## Team Members
+- Dhanavi Deore
+- Snehal Pawar
